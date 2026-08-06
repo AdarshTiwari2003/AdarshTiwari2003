@@ -100,8 +100,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="github stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" alt="github streak" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AdarshTiwari2003&show_icons=true&theme=tokyonight" alt="github stats" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AdarshTiwari2003&theme=tokyonight" alt="github streak" height="165" />
 </p>
 
 <p align="center">
@@ -113,8 +113,7 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/manish-purohit-a97215277/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Manish%20Purohit-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/adarsh-tiwari-2b9b7040a/" target="_blank">
   </a>
 </p>
 
