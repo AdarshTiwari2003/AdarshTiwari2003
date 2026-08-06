@@ -105,7 +105,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdarshTiwari2003&layout=compact&theme=tokyonight" alt="top languages" />
 </p>
 
 ---
